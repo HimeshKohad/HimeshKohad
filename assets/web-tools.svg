@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="64" viewBox="0 0 500 64">
+<text x="0" y="13" fill="#8b949e" font-family="Arial,sans-serif" font-size="12" letter-spacing="1">WEB · TOOLS</text>
+<g fill="#161b22" stroke="#30363d"><rect x="0" y="23" width="64" height="32" rx="16"/><rect x="72" y="23" width="96" height="32" rx="16"/><rect x="176" y="23" width="88" height="32" rx="16"/><rect x="272" y="23" width="54" height="32" rx="16"/><rect x="334" y="23" width="82" height="32" rx="16"/></g>
+<g fill="#79c0ff" font-family="Arial,sans-serif" font-size="12" text-anchor="middle"><text x="32" y="43">React</text><text x="120" y="43">HTML/CSS</text><text x="220" y="43">Tailwind</text><text x="299" y="43">Git</text><text x="375" y="43">Arduino</text></g>
+</svg>

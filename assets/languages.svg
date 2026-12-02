@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="64" viewBox="0 0 410 64">
+<text x="0" y="13" fill="#8b949e" font-family="Arial,sans-serif" font-size="12" letter-spacing="1">LANGUAGES</text>
+<g fill="#161b22" stroke="#30363d"><rect x="0" y="23" width="65" height="32" rx="16"/><rect x="73" y="23" width="60" height="32" rx="16"/><rect x="141" y="23" width="60" height="32" rx="16"/><rect x="209" y="23" width="96" height="32" rx="16"/></g>
+<g fill="#79c0ff" font-family="Arial,sans-serif" font-size="12" text-anchor="middle"><text x="32.5" y="43">Python</text><text x="103" y="43">C++</text><text x="171" y="43">Java</text><text x="257" y="43">JavaScript</text></g>
+</svg>
