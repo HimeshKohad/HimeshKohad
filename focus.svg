@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="170" viewBox="0 0 800 170">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#182b38"/></linearGradient>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#80c9d1" stroke-opacity=".13"/></pattern></defs>
+<rect width="800" height="170" rx="12" fill="url(#bg)"/><rect width="800" height="170" rx="12" fill="url(#grid)"/>
+<rect x="1" y="1" width="798" height="168" rx="12" fill="none" stroke="#315365" stroke-width="2"/>
+<g font-family="Consolas,monospace"><text x="20" y="29" font-size="13" fill="#64dfc0">CURRENT FOCUS</text>
+<text x="20" y="155" font-size="12" fill="#93aebd">Engineering interests  /  continuous learning</text><rect x="20.00" y="47" width="248.00" height="79" rx="8" fill="#142838" stroke="#315365" stroke-width="2"/>
+<rect x="20.00" y="47" width="248.00" height="79" rx="8" fill="#19323e" stroke="#64dfc0" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.0333;0.1167;0.2667;1" dur="4.8s" repeatCount="indefinite"/></rect>
+<text x="30.00" y="77" fill="#edf5fa" font-family="Segoe UI,sans-serif" font-size="17">Backend architecture</text>
+<text x="30.00" y="99" fill="#a9bdcb" font-size="11">Services &amp; APIs</text>
+<path d="M30.00 116h228.00" stroke="#315365" stroke-width="2"/>
+<path d="M30.00 116h228.00" stroke="#64dfc0" stroke-width="2" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"><animate attributeName="stroke-dashoffset" values="100;100;0;100;100" keyTimes="0;0.0333;0.1167;0.2667;1" dur="4.8s" repeatCount="indefinite"/></path><rect x="276.00" y="47" width="248.00" height="79" rx="8" fill="#142838" stroke="#315365" stroke-width="2"/>
+<rect x="276.00" y="47" width="248.00" height="79" rx="8" fill="#19323e" stroke="#64dfc0" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.3667;0.45;0.6;1" dur="4.8s" repeatCount="indefinite"/></rect>
+<text x="286.00" y="77" fill="#edf5fa" font-family="Segoe UI,sans-serif" font-size="17">Systems &amp; networking</text>
+<text x="286.00" y="99" fill="#a9bdcb" font-size="11">Linux internals</text>
+<path d="M286.00 116h228.00" stroke="#315365" stroke-width="2"/>
+<path d="M286.00 116h228.00" stroke="#64dfc0" stroke-width="2" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"><animate attributeName="stroke-dashoffset" values="100;100;0;100;100" keyTimes="0;0.3667;0.45;0.6;1" dur="4.8s" repeatCount="indefinite"/></path><rect x="532.00" y="47" width="248.00" height="79" rx="8" fill="#142838" stroke="#315365" stroke-width="2"/>
+<rect x="532.00" y="47" width="248.00" height="79" rx="8" fill="#19323e" stroke="#64dfc0" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.7;0.7833;0.9333;1" dur="4.8s" repeatCount="indefinite"/></rect>
+<text x="542.00" y="77" fill="#edf5fa" font-family="Segoe UI,sans-serif" font-size="17">Algorithms</text>
+<text x="542.00" y="99" fill="#a9bdcb" font-size="11">Problem solving</text>
+<path d="M542.00 116h228.00" stroke="#315365" stroke-width="2"/>
+<path d="M542.00 116h228.00" stroke="#64dfc0" stroke-width="2" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"><animate attributeName="stroke-dashoffset" values="100;100;0;100;100" keyTimes="0;0.7;0.7833;0.9333;1" dur="4.8s" repeatCount="indefinite"/></path></g></svg>

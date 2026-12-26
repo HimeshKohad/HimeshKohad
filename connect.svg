@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="170" viewBox="0 0 800 170">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#182b38"/></linearGradient>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#80c9d1" stroke-opacity=".13"/></pattern></defs>
+<rect width="800" height="170" rx="12" fill="url(#bg)"/><rect width="800" height="170" rx="12" fill="url(#grid)"/>
+<rect x="1" y="1" width="798" height="168" rx="12" fill="none" stroke="#315365" stroke-width="2"/>
+<g font-family="Consolas,monospace"><text x="20" y="29" font-size="13" fill="#64dfc0">FIND ME</text>
+<text x="20" y="155" font-size="12" fill="#93aebd">Connect  /  professional links</text><path d="M150 76H650" stroke="#315365" stroke-width="2"/><circle cx="150" cy="76" r="6" fill="#93aebd"/>
+<circle cx="150" cy="76" r="12" fill="none" stroke="#64dfc0" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.030;0.150;0.300;1" dur="4.8s" repeatCount="indefinite"/></circle>
+<text x="150" y="116" text-anchor="middle" font-family="Segoe UI,sans-serif" font-size="17" fill="#edf5fa">Email</text><circle cx="400" cy="76" r="6" fill="#93aebd"/>
+<circle cx="400" cy="76" r="12" fill="none" stroke="#64dfc0" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.363;0.483;0.633;1" dur="4.8s" repeatCount="indefinite"/></circle>
+<text x="400" y="116" text-anchor="middle" font-family="Segoe UI,sans-serif" font-size="17" fill="#edf5fa">LinkedIn</text><circle cx="650" cy="76" r="6" fill="#93aebd"/>
+<circle cx="650" cy="76" r="12" fill="none" stroke="#64dfc0" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.697;0.817;0.967;1" dur="4.8s" repeatCount="indefinite"/></circle>
+<text x="650" y="116" text-anchor="middle" font-family="Segoe UI,sans-serif" font-size="17" fill="#edf5fa">LeetCode</text><circle r="4" fill="#f6c778"><animateMotion path="M150 76H650" dur="4.8s" repeatCount="indefinite"/></circle></g></svg>
