@@ -14,6 +14,8 @@ I learn by building, debugging, and following questions down to their fundamenta
 
 ## Technical Toolkit
 
+<div align="center"><img src="./toolkit.gif" width="800" alt="Animated technical toolkit" /></div>
+
 | Domain | Tools |
 | --- | --- |
 | Languages | Python · C++ · Java · JavaScript |
@@ -23,11 +25,15 @@ I learn by building, debugging, and following questions down to their fundamenta
 
 ## Current Focus
 
+<div align="center"><img src="./focus.gif" width="800" alt="Animated current focus areas" /></div>
+
 - Design maintainable backend services.
 - Explore networking and operating system internals.
 - Sharpen algorithmic reasoning through practice.
 
 ## Find Me
+
+<div align="center"><img src="./connect.gif" width="800" alt="Animated contact links overview" /></div>
 
 [Email](mailto:himeshkohad.work@gmail.com) · [LinkedIn](https://www.linkedin.com/in/himeshkohad/) · [LeetCode](https://leetcode.com/u/HimeshKohad/)
 
