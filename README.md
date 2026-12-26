@@ -14,7 +14,7 @@ I learn by building, debugging, and following questions down to their fundamenta
 
 ## Technical Toolkit
 
-<img src="./toolkit.gif" width="100%" alt="Animated technical toolkit" />
+<img src="./toolkit.svg" width="100%" alt="Animated technical toolkit" />
 
 | Domain | Tools |
 | --- | --- |
@@ -25,7 +25,7 @@ I learn by building, debugging, and following questions down to their fundamenta
 
 ## Current Focus
 
-<img src="./focus.gif" width="100%" alt="Animated current focus areas" />
+<img src="./focus.svg" width="100%" alt="Animated current focus areas" />
 
 - Design maintainable backend services.
 - Explore networking and operating system internals.
@@ -33,7 +33,7 @@ I learn by building, debugging, and following questions down to their fundamenta
 
 ## Find Me
 
-<img src="./connect.gif" width="100%" alt="Animated contact links overview" />
+<img src="./connect.svg" width="100%" alt="Animated contact links overview" />
 
 [Email](mailto:himeshkohad.work@gmail.com) · [LinkedIn](https://www.linkedin.com/in/himeshkohad/) · [LeetCode](https://leetcode.com/u/HimeshKohad/)
 
