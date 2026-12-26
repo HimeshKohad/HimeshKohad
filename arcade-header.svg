@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="250" viewBox="0 0 840 250">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#182b38"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#80c9d1" stroke-opacity=".12"/></pattern></defs>
+<rect width="840" height="250" rx="16" fill="url(#bg)"/><rect width="840" height="250" rx="16" fill="url(#grid)"/>
+<g font-family="Consolas,monospace"><text x="32" y="40" fill="#64dfc0" font-size="13" letter-spacing="3">ENGINEER ARCADE / 01</text>
+<text x="30" y="104" fill="#f0f6fc" font-size="48" font-weight="bold">Himesh Kohad</text>
+<text x="33" y="141" fill="#a9bdcb" font-size="19">Systems · Backend · Algorithms</text>
+<text x="33" y="208" fill="#64dfc0" font-size="15">&gt; explore the internals</text><rect x="251" y="194" width="9" height="17" fill="#64dfc0"><animate attributeName="opacity" values="1;1;0;0;1" dur="1.2s" repeatCount="indefinite"/></rect></g>
+<g fill="none" stroke="#56cbb9" stroke-width="2"><circle cx="686" cy="123" r="74" opacity=".35"/><circle cx="686" cy="123" r="52" opacity=".5"/><g><path d="M686 49 L750 160 L622 160 Z M686 197 L622 86 L750 86 Z" opacity=".8"/><animateTransform attributeName="transform" type="rotate" from="0 686 123" to="360 686 123" dur="18s" repeatCount="indefinite"/></g></g>
+<circle cx="686" cy="123" r="10" fill="#64dfc0"><animate attributeName="r" values="8;13;8" dur="2s" repeatCount="indefinite"/></circle>
+<circle r="4" fill="#f6c778"><animateMotion path="M686 49 A74 74 0 1 1 685.99 49" dur="5s" repeatCount="indefinite"/></circle></svg>

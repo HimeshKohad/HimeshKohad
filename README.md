@@ -1,27 +1,40 @@
 <div align="center">
-  <img src="./assets/header.svg" width="760" alt="Systems, Backend, Python — Himesh Kohad" />
-  <br />
-  <img src="./assets/intro-loop.gif?v=3" width="420" alt="Curious about what's under the hood" />
+<img src="./arcade-header.svg" width="840" alt="Engineer Arcade — Himesh Kohad, Systems, Backend, Algorithms" />
+
+**Systems Engineer · Backend Developer · Curious Builder**
+
+[Play the backend challenge](./start.md) · [LinkedIn](https://www.linkedin.com/in/himeshkohad/) · [Email](mailto:himeshkohad.work@gmail.com)
 </div>
 
----
+## Player profile
 
-### Hey, I'm Himesh 👋
+Hey, I'm Himesh. I'm a systems engineer interested in the machinery behind software: how requests travel, how data is stored, and how algorithms shape performance.
 
-System Engineer interested in **backend engineering, algorithms, and how software works beneath the surface.** I learn by building, experimenting, and tracing ideas back to their fundamentals.
+I learn by building, debugging, and following questions down to their fundamentals. Python is part of my everyday toolkit, and I also explore lower-level ideas with C++.
 
-### Toolkit
+## Inventory
 
-<img src="./assets/languages.svg" width="410" alt="Languages: Python, C++, Java, JavaScript" />
+| Domain | Tools |
+| --- | --- |
+| Languages | Python · C++ · Java · JavaScript |
+| Backend & data | FastAPI · PostgreSQL · SQLite |
+| Systems | Linux · Docker · Git |
+| Web | React · HTML · CSS · Tailwind |
 
-<img src="./assets/backend.svg" width="530" alt="Backend, data, and systems: FastAPI, PostgreSQL, SQLite, Docker, Linux" />
+## Current quests
 
-<img src="./assets/web-tools.svg" width="500" alt="Web and tools: React, HTML and CSS, Tailwind, Git, Arduino" />
+- Design maintainable backend services.
+- Explore networking and operating system internals.
+- Sharpen algorithmic reasoning through practice.
 
-### Find me
+## Arcade challenge
 
-<a href="mailto:himeshkohad.work@gmail.com"><img src="./assets/email.svg" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/himeshkohad/"><img src="./assets/linkedin.svg" alt="LinkedIn" /></a>
-<a href="https://leetcode.com/u/HimeshKohad/"><img src="./assets/leetcode.svg" alt="LeetCode" /></a>
+**Backend Debugger** is a three-round, link-based quiz. Choose an answer each round to advance and see your score at the end. No setup required.
+
+**[▶ Start a game](./start.md)**
+
+## Find me
+
+[Email](mailto:himeshkohad.work@gmail.com) · [LinkedIn](https://www.linkedin.com/in/himeshkohad/) · [LeetCode](https://leetcode.com/u/HimeshKohad/)
 
 <div align="center"><sub>Understand the fundamentals → build with them → go deeper.</sub></div>
